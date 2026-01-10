@@ -200,7 +200,7 @@ class BasicBot:
         request = {
             "symbol": normalized_symbol,
             "side": normalized_side,
-            "type": "STOP",
+            "type": Client.FUTURE_ORDER_TYPE_STOP,
             "quantity": quantity,
             "price": price,
             "stopPrice": stop_price,

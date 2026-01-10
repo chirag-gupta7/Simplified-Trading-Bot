@@ -34,7 +34,7 @@ trading_bot/
 
 ## Features
 
-- **Order Types**: Market and Limit (GTC) orders
+- **Order Types**: Market, Limit (GTC), and Stop-Limit orders
 - **Sides**: BUY and SELL
 - **Input Validation**: Strict validation with retry loops
 - **Logging**: Timestamped logs to console and file (bot.log)
@@ -117,10 +117,11 @@ Logs are written to:
 
 ## Supported Order Types
 
-| Type   | Description                              |
-|--------|------------------------------------------|
-| MARKET | Executes immediately at best price       |
-| LIMIT  | Executes at specified price (GTC)        |
+| Type        | Description                                      |
+|-------------|--------------------------------------------------|
+| MARKET      | Executes immediately at best price               |
+| LIMIT       | Executes at specified price (GTC)                |
+| STOP_LIMIT  | Executes at limit price when stop price triggered|
 
 ## Error Handling
 
@@ -140,7 +141,6 @@ Logs are written to:
 
 ## Future Improvements
 
-- Add stop-limit and stop-market order types
 - Implement risk management (max position size, daily loss limits)
 - Add strategy modules (indicators, signals)
 - Build automated test suite (pytest)
