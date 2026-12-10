@@ -1,4 +1,4 @@
-﻿"""Application entry point and orchestration."""
+"""Application entry point and orchestration."""
 # GLOBAL CONTEXT — DO NOT IGNORE
 # This project is a modular Python-based Binance Futures trading bot.
 # All code generated in this project is interconnected and must remain compatible across files and future extensions.

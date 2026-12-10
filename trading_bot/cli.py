@@ -1,4 +1,4 @@
-﻿"""Command-line user input collection and validation for the trading bot.
+"""Command-line user input collection and validation for the trading bot.
 This module gathers and validates order parameters using interactive prompts.
 No Binance logic or trading orchestration lives here.
 """

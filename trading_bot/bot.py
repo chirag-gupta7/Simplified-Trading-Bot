@@ -1,4 +1,4 @@
-﻿"""Binance interaction layer.
+"""Binance interaction layer.
 All communication with Binance lives here. No user I/O logic.
 """
 from __future__ import annotations
